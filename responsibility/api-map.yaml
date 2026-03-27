@@ -1,0 +1,12 @@
+domain: dashboard
+api_map:
+  - endpoint: POST /api/dashboards
+    capability: dashboards.create
+    invariants:
+      - dashboards.dashboard_code.unique
+  - endpoint: GET /api/dashboards/{id}
+    capability: dashboards.read
+    invariants: []
+  - endpoint: GET /api/dashboards
+    capability: dashboards.list
+    invariants: []

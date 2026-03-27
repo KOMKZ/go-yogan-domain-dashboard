@@ -1,0 +1,23 @@
+domain: dashboard
+pages:
+  - key: dashboards.list
+    route: /dashboards
+    component: DashboardListPage
+  - key: dashboards.form
+    route: /dashboards/new
+    component: DashboardFormDrawer
+permissions:
+  - key: dashboards.read
+    description: read dashboards
+  - key: dashboards.write
+    description: write dashboards
+fields:
+  - key: dashboard_code
+    type: string
+    required: true
+  - key: name
+    type: string
+    required: true
+  - key: status
+    type: string
+    required: true

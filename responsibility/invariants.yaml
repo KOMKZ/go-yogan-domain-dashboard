@@ -1,0 +1,8 @@
+domain: dashboard
+invariants:
+  - key: dashboards.dashboard_code.unique
+    level: hard
+    rule: dashboard_code must be unique
+    enforced_by:
+      - db.unique_index.uk_dashboards_dashboard_code
+      - service.register

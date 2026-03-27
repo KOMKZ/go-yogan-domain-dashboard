@@ -1,0 +1,19 @@
+domain: dashboard
+module: github.com/KOMKZ/go-yogan-domain-dashboard
+entrypoints:
+  model: model/dashboard.go
+  repository: repository/dashboard_repository.go
+  service: service/dashboard_service.go
+  provider: provider/do/dashboard_service_provider.go
+contracts:
+  openapi: contract/openapi.yaml
+  ui_manifest: contract/ui-manifest.yaml
+responsibility:
+  boundary: responsibility/boundary.md
+  capabilities: responsibility/capabilities.yaml
+  invariants: responsibility/invariants.yaml
+  api_map: responsibility/api-map.yaml
+  ui_map: responsibility/ui-map.yaml
+migrations:
+  directory: migrations
+  initial: migrations/20260308154725_create_dashboards_table.up.sql

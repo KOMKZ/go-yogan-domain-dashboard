@@ -1,0 +1,8 @@
+domain: dashboard
+capabilities:
+  - key: dashboards.create
+    description: create dashboard
+  - key: dashboards.read
+    description: get dashboard detail
+  - key: dashboards.list
+    description: list dashboards

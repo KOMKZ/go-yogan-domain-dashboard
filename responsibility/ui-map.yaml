@@ -1,0 +1,10 @@
+domain: dashboard
+ui_map:
+  - page_key: dashboards.list
+    route: /dashboards
+    capabilities:
+      - dashboards.list
+  - page_key: dashboards.form
+    route: /dashboards/new
+    capabilities:
+      - dashboards.create
